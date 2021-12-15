@@ -1,0 +1,1 @@
+Package `org.scalafx.extras.mvcfx` contains support for creating using model-view-controller pattern together with FXML UI layout.
